@@ -240,6 +240,9 @@ have to be that way. There are open-source alternatives that respect your privac
 
 ## Productivity
 
+### Recipe & Kitchen Management
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
+
 ### Office Suite
 
 Everyone needs an office suite occasionally. Software like Microsoft Office,
